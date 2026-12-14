@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Fichiers Java compilés
+*.class
+
+# Journaux
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Configuration sensible
+.env
+*.local.properties
